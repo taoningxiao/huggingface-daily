@@ -96,3 +96,7 @@ HuggingFace 当日暂无论文（可能是节假日或数据延迟），正常�
 **Q：如何修改每日推送数量？**
 
 修改 `main.py` 中 `fetch_daily_papers(date_str, top_n=10)` 的 `top_n` 参数。
+
+## ❤️ 致谢
+- [zotero-arxiv-daily](https://github.com/TideDra/zotero-arxiv-daily)
+- [Claude Code](https://claude.com/product/claude-code)
